@@ -37,6 +37,14 @@ export const projects = [
     image: "projects/thesis.webp",
   },
   {
+    title: "Rusty HULK",
+    stack: ["Rust", "Compilers", "ARM64", "x86-64"],
+    description:
+      "Compiler for HULK, the teaching language of MatCom. Type inference, an intermediate representation, MIPS32 and native ARM64/x86-64 code generation, a garbage collector and a language server.",
+    image: "projects/rusty-hulk.webp",
+    sourceUrl: "https://github.com/raudel25/rusty-hulk",
+  },
+  {
     title: "Travel Agency",
     stack: ["React", "Antd", ".NET", "MySQL", "OData"],
     description:
@@ -57,11 +65,13 @@ export const projects = [
   },
   {
     title: "Chess",
-    stack: ["Python", "pygame"],
+    stack: ["Rust", "egui", "Android"],
     description:
-      "Chess engine with MiniMax (alpha-beta pruning) and Monte Carlo tree search players, playable through a pygame interface.",
-    image: "projects/chess.webp",
-    sourceUrl: "https://github.com/raudel25/Chess",
+      "Chess app with MiniMax (alpha-beta, PVS, transposition table) and Monte Carlo tree search engines, plus Stockfish over UCI. Desktop and Android builds. Rust port of my earlier Python version.",
+    image: "projects/chess-rs.webp",
+    sourceUrl: "https://github.com/raudel25/chess-rs",
+    liveUrl: "https://github.com/raudel25/chess-rs/releases",
+    liveLabel: "Releases",
   },
   {
     title: "Matcom Social",
@@ -69,7 +79,7 @@ export const projects = [
     description:
       "Social network with profiles, posts and followers, backed by a Go API.",
     image: "projects/social-network.webp",
-    sourceUrl: "https://github.com/raudel25/social-network-api",
+    sourceUrl: "https://github.com/raudel25/social-network",
     liveUrl: "https://social-network-client-6f8h.onrender.com",
   },
   {
@@ -82,28 +92,12 @@ export const projects = [
   },
   {
     title: "Expression",
-    stack: ["C#", "Blazor", "Bootstrap"],
+    stack: ["C#", "WebAssembly", "React", "TypeScript"],
     description:
-      "Parses math expressions from text, computes their derivatives and evaluates them with BigNum, my own arbitrary-precision number library.",
+      "Parses math expressions, differentiates them, expands Taylor series and plots them. Evaluates with BigNum, my own arbitrary-precision library in C#, compiled to WebAssembly so it all runs in the browser.",
     image: "projects/Expression.webp",
     sourceUrl: "https://github.com/raudel25/Expression",
-    liveUrl: "https://expression-dxtu.onrender.com",
-  },
-  {
-    title: "Journal App",
-    stack: ["React", "Redux", "Supabase"],
-    description: "Web app where users write and store their notes.",
-    image: "projects/JournalApp.webp",
-    sourceUrl: "https://github.com/raudel25/Journal-App",
-    liveUrl: "https://raudel25.github.io/Journal-App/",
-  },
-  {
-    title: "Calendar App",
-    stack: ["React", "Redux", ".NET", "PostgreSQL"],
-    description: "Calendar where users create and manage their events.",
-    image: "projects/CalendarApp.webp",
-    sourceUrl: "https://github.com/raudel25/Calendar-App",
-    liveUrl: "https://calendar-app-44rm.onrender.com/",
+    liveUrl: "https://raudel25-expression.vercel.app/",
   },
 ];
 
