@@ -43,6 +43,8 @@ export const projects = [
       "Compiler for HULK, the teaching language of MatCom. Type inference, an intermediate representation, MIPS32 and native ARM64/x86-64 code generation, a garbage collector and a language server.",
     image: "projects/rusty-hulk.webp",
     sourceUrl: "https://github.com/raudel25/rusty-hulk",
+    liveUrl: "https://github.com/raudel25/rusty-hulk/releases",
+    liveLabel: "Releases",
   },
   {
     title: "Travel Agency",
