@@ -48,9 +48,9 @@ export const projects = [
   },
   {
     title: "Travel Agency",
-    stack: ["React", "Antd", ".NET", "MySQL", "OData"],
+    stack: ["React", "TypeScript", "Ant Design", ".NET", "PostgreSQL", "OData", "Stripe"],
     description:
-      "Web platform connecting tourists with travel agencies, with a React client and an ASP.NET Core API over MySQL.",
+      "Marketplace where travel agencies publish hotel, flight and excursion offers, bundle them into packages and sell them online with Stripe or at the counter. Reserves lock offers in the database so the last places are never oversold, plus dashboards and CSV/Excel exports. React and TypeScript client on an ASP.NET Core (.NET 10) API with OData over PostgreSQL, with integration tests on Testcontainers.",
     image: "projects/TravelAgency.webp",
     sourceUrl: "https://github.com/ARJ-Code/Travel-Agency",
     liveUrl: "https://travel-agency-client.onrender.com/",
@@ -100,6 +100,16 @@ export const projects = [
     image: "projects/Expression.webp",
     sourceUrl: "https://github.com/raudel25/Expression",
     liveUrl: "https://raudel25-expression.vercel.app/",
+  },
+  {
+    title: "devclean",
+    stack: ["Rust", "CLI", "rayon", "TOML"],
+    description:
+      "CLI that reclaims disk space from developer projects and Xcode on macOS and Linux. Deletes only what git ignores and the toolchain regenerates, at three levels (caches, build output, dependencies), across 19 built-in toolchains defined in TOML and extensible per user or project.",
+    image: "projects/devclean.webp",
+    sourceUrl: "https://github.com/raudel25/devclean-rs",
+    liveUrl: "https://github.com/raudel25/devclean-rs/releases",
+    liveLabel: "Releases",
   },
 ];
 
