@@ -30,23 +30,6 @@ export const socials = [
 
 export const projects = [
   {
-    title: "Undergraduate Thesis",
-    stack: ["Formal languages", "Complexity theory", "SAT"],
-    description:
-      "An approximation to the language of all satisfiable Boolean formulas. Links SAT with formal language theory and shows that Range Concatenation Grammars capture all NP problems.",
-    image: "projects/thesis.webp",
-  },
-  {
-    title: "Rusty HULK",
-    stack: ["Rust", "Compilers", "ARM64", "x86-64"],
-    description:
-      "Compiler for HULK, the teaching language of MatCom. Type inference, an intermediate representation, MIPS32 and native ARM64/x86-64 code generation, a garbage collector and a language server.",
-    image: "projects/rusty-hulk.webp",
-    sourceUrl: "https://github.com/raudel25/rusty-hulk",
-    liveUrl: "https://github.com/raudel25/rusty-hulk/releases",
-    liveLabel: "Releases",
-  },
-  {
     title: "Travel Agency",
     stack: ["React", "TypeScript", "Ant Design", ".NET", "PostgreSQL", "OData", "Stripe"],
     description:
@@ -56,13 +39,13 @@ export const projects = [
     liveUrl: "https://travel-agency-client.onrender.com/",
   },
   {
-    title: "Cinemapedia",
-    stack: ["Flutter", "Dart"],
+    title: "Rusty HULK",
+    stack: ["Rust", "Compilers", "ARM64", "x86-64"],
     description:
-      "Mobile client for The Movie Database that shows what's playing in theaters.",
-    image: "projects/Cinemapedia.webp",
-    sourceUrl: "https://github.com/raudel25/cinemapedia_app",
-    liveUrl: "https://github.com/raudel25/cinemapedia_app/releases",
+      "Compiler for HULK, the teaching language of MatCom. Type inference, an intermediate representation, MIPS32 and native ARM64/x86-64 code generation, a garbage collector and a language server.",
+    image: "projects/rusty-hulk.webp",
+    sourceUrl: "https://github.com/raudel25/rusty-hulk",
+    liveUrl: "https://github.com/raudel25/rusty-hulk/releases",
     liveLabel: "Releases",
   },
   {
@@ -76,6 +59,15 @@ export const projects = [
     liveLabel: "Releases",
   },
   {
+    title: "Expression",
+    stack: ["C#", "WebAssembly", "React", "TypeScript"],
+    description:
+      "Parses math expressions, differentiates them, expands Taylor series and plots them. Evaluates with BigNum, my own arbitrary-precision library in C#, compiled to WebAssembly so it all runs in the browser.",
+    image: "projects/Expression.webp",
+    sourceUrl: "https://github.com/raudel25/Expression",
+    liveUrl: "https://raudel25-expression.vercel.app/",
+  },
+  {
     title: "Matcom Social",
     stack: ["React", "Material UI", "Go", "PostgreSQL"],
     description:
@@ -85,21 +77,11 @@ export const projects = [
     liveUrl: "https://social-network-client-6f8h.onrender.com",
   },
   {
-    title: "Teslo Shop",
-    stack: ["React", "Next.js", "Tailwind CSS", "PostgreSQL"],
-    description: "Clothing e-commerce store built with Next.js.",
-    image: "projects/teslo-shop.webp",
-    sourceUrl: "https://github.com/raudel25/teslo-shop",
-    liveUrl: "https://teslo-shop-phi.vercel.app/",
-  },
-  {
-    title: "Expression",
-    stack: ["C#", "WebAssembly", "React", "TypeScript"],
+    title: "Undergraduate Thesis",
+    stack: ["Formal languages", "Complexity theory", "SAT"],
     description:
-      "Parses math expressions, differentiates them, expands Taylor series and plots them. Evaluates with BigNum, my own arbitrary-precision library in C#, compiled to WebAssembly so it all runs in the browser.",
-    image: "projects/Expression.webp",
-    sourceUrl: "https://github.com/raudel25/Expression",
-    liveUrl: "https://raudel25-expression.vercel.app/",
+      "An approximation to the language of all satisfiable Boolean formulas. Links SAT with formal language theory and shows that Range Concatenation Grammars capture all NP problems.",
+    image: "projects/thesis.webp",
   },
   {
     title: "devclean",
@@ -110,6 +92,24 @@ export const projects = [
     sourceUrl: "https://github.com/raudel25/devclean-rs",
     liveUrl: "https://github.com/raudel25/devclean-rs/releases",
     liveLabel: "Releases",
+  },
+  {
+    title: "Cinemapedia",
+    stack: ["Flutter", "Dart"],
+    description:
+      "Mobile client for The Movie Database that shows what's playing in theaters.",
+    image: "projects/Cinemapedia.webp",
+    sourceUrl: "https://github.com/raudel25/cinemapedia_app",
+    liveUrl: "https://github.com/raudel25/cinemapedia_app/releases",
+    liveLabel: "Releases",
+  },
+  {
+    title: "Teslo Shop",
+    stack: ["React", "Next.js", "Tailwind CSS", "PostgreSQL"],
+    description: "Clothing e-commerce store built with Next.js.",
+    image: "projects/teslo-shop.webp",
+    sourceUrl: "https://github.com/raudel25/teslo-shop",
+    liveUrl: "https://teslo-shop-phi.vercel.app/",
   },
 ];
 
