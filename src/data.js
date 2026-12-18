@@ -50,9 +50,9 @@ export const projects = [
   },
   {
     title: "Chess",
-    stack: ["Rust", "egui", "Android"],
+    stack: ["Rust", "egui", "Flutter", "flutter_rust_bridge"],
     description:
-      "Chess app with MiniMax (alpha-beta, PVS, transposition table) and Monte Carlo tree search engines, plus Stockfish over UCI. Desktop and Android builds. Rust port of my earlier Python version.",
+      "Chess with MiniMax (alpha-beta, PVS, transposition table) and Monte Carlo tree search engines, plus Stockfish over UCI. Desktop app in egui and an iOS and Android app in Flutter that runs the same Rust engines through flutter_rust_bridge. Rust port of my earlier Python version.",
     image: "projects/chess-rs.webp",
     sourceUrl: "https://github.com/raudel25/chess-rs",
     liveUrl: "https://github.com/raudel25/chess-rs/releases",
